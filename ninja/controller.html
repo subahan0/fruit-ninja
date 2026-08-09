@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Motion Blade Controller</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="controller-screen">
+    <main class="phone-panel">
+      <h1>Motion Blade</h1>
+      <div id="status" class="status">Disconnected</div>
+      <div id="bladePreview" class="blade-preview">
+        <span></span>
+      </div>
+      <div class="controller-actions">
+        <button id="connectBtn" type="button">Connect</button>
+        <button id="calibrateBtn" type="button">Calibrate again</button>
+      </div>
+      <p class="hint">Tap Connect and hold the phone naturally for a moment. Point and rotate your wrist like the controller in the reference video.</p>
+      <dl class="readout">
+        <div><dt>X</dt><dd id="xRead">0.50</dd></div>
+        <div><dt>Y</dt><dd id="yRead">0.50</dd></div>
+        <div><dt>Speed</dt><dd id="speedRead">0.00</dd></div>
+      </dl>
+    </main>
+    <script src="controller.js"></script>
+  </body>
+</html>
